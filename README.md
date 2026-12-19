@@ -456,5 +456,3 @@ Do not add estimated performance values. Copy numerical results from your own co
 Deep Learning PR 6
 
 **Project:** Opening the Transformer – Attention, Encoder, Decoder and Inference with Pretrained Models
-
-**GitHub:** Add your repository link here
