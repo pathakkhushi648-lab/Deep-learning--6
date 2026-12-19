@@ -1,0 +1,19 @@
+Transformer models
+torch==2.5.1
+transformers==4.46.3
+datasets==3.1.0
+
+# Data handling and numerical computation
+numpy==1.26.4
+pandas==2.2.3
+
+# Visualization
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# T5 tokenizer support
+sentencepiece==0.2.0
+
+# Jupyter notebook support
+notebook==7.2.2
+ipykernel==6.29.5
